@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya joshi| Data Analyst Portfolio</title>
+  <meta name="description" content="Data Analyst portfolio showcasing SQL, Python, Excel, and Power BI projects, analytics experience, education, and certifications." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Background Grid & Glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--bottom" aria-hidden="true"></div>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <!-- EDIT: Brand Name / Logo -->
+      <a href="#hero" class="brand" aria-label="Home">
+        <span class="brand__mark">&lt;/&gt;</span>
+        <span class="brand__text">Aditya<span class="accent">.data</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- EDIT: Replace href with your actual resume PDF path -->
+        <a href="index1(1).pdf" download class="btn btn--primary btn--sm">
+          <span>Download Resume</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+        </a>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero section" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <!-- EDIT: Availability / Target Role -->
+            <span>Open to Data Analyst &amp; BI Roles</span>
+          </div>
+
+          <!-- EDIT: Name & Headline -->
+          <h1 class="hero__title">
+            Hi, I&apos;m <span class="gradient-text">Aditya joshi</span>.
+            <span class="hero__subtitle-line">Turning raw data into clear business decisions.</span>
+          </h1>
+
+          <!-- EDIT: Concise Value Proposition -->
+          <p class="hero__desc">
+            Data Analyst specializing in <strong>SQL</strong>, <strong>Python</strong>, <strong>Excel</strong>, and <strong>Power BI</strong>.
+            I build automated data pipelines, cohort &amp; funnel models, and executive dashboards that uncover revenue opportunities and reduce operational friction.
+          </p>
+
+          <!-- Primary CTA Buttons: Resume, GitHub, LinkedIn -->
+          <div class="hero__cta-group">
+            <!-- EDIT: Replace href with your actual resume PDF path -->
+            <a href="index1 (1).pdf" download class="btn btn--primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <!-- EDIT: Replace with your GitHub URL -->
+            <a href="https://github.com/adityajoshi2210-alt!" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <!-- EDIT: Replace with your LinkedIn URL -->
+            <a href=linkedin.com/in/aditya-joshi-a58b26450 target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <!-- EDIT: Highlight Key Impact Metrics -->
+          <div class="hero__stats">
+            <div class="stat-item">
+              <span class="stat-item__num" data-target="18">0</span><span class="stat-item__suffix">+</span>
+              <span class="stat-item__label">Hours Saved/Wk via Automation</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__num" data-target="12">0</span><span class="stat-item__suffix">M+</span>
+              <span class="stat-item__label">Rows Queried &amp; Modeled</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__num" data-target="6">0</span>
+              <span class="stat-item__label">End-to-End Analytics Projects</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Photo Frame -->
+        <div class="hero__visual reveal">
+          <div class="profile-frame">
+            <div class="profile-frame__ring" aria-hidden="true"></div>
+            <!-- EDIT: Replace src with your uploaded professional profile photo -->
+            <img
+              src="adii2.jpeg"
+              alt="Alex Rivera - Data Analyst"
+              class="profile-frame__img"
+            />
+            <div class="floating-badge floating-badge--top">
+              <span class="mono">SQL • Python</span>
+              <small>ETL &amp; Modeling</small>
+            </div>
+            <div class="floating-badge floating-badge--bottom">
+              <span class="mono">Power BI • Excel</span>
+              <small>Decision Dashboards</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME SECTION ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / ABOUT ME</span>
+          <h2 class="section-title">Bridging messy data and measurable impact</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__text glass-card reveal">
+            <!-- EDIT: Personalize your About Me paragraphs -->
+            <p>
+              I&apos;m a detail-driven <strong>Data Analyst</strong> with a strong foundation in statistical analysis, relational database querying, data cleaning, and interactive business intelligence. I enjoy taking ambiguous business questions—like why customer retention dips in month two or where supply chain bottlenecks occur—and translating them into clear, actionable recommendations.
+            </p>
+            <p>
+              My workflow focuses on reproducibility and clarity: writing clean SQL queries and Python scripts for data preparation, structuring financial and operational models in Excel, and designing intuitive Power BI reports tailored to stakeholders.
+            </p>
+          </div>
+
+          <div class="about__highlights reveal">
+            <!-- EDIT: Tailor what you bring to a team -->
+            <div class="highlight-card glass-card">
+              <h3>Analytical Rigor</h3>
+              <p>A/B testing, cohort retention, variance analysis, and KPI metric definitions aligned with business goals.</p>
+            </div>
+            <div class="highlight-card glass-card">
+              <h3>Stakeholder Storytelling</h3>
+              <p>Translating technical findings into concise executive summaries, clear visuals, and next steps.</p>
+            </div>
+            <div class="highlight-card glass-card">
+              <h3>Workflow Automation</h3>
+              <p>Replacing manual spreadsheet drudgery with repeatable SQL views, Python scripts, and Power Query.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / CORE TOOLKIT</span>
+          <h2 class="section-title">Technical skills built for analytics</h2>
+          <p class="section-desc">Core tools I use daily across data extraction, transformation, modeling, and visualization.</p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- SQL -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-badge mono">SQL</span>
+              <span class="skill-level">Advanced</span>
+            </div>
+            <h3 class="skill-card__title">Relational Querying &amp; Modeling</h3>
+            <p class="skill-card__desc">Complex joins, CTEs, window functions, aggregations, and clean analytical views for reporting.</p>
+            <ul class="tag-list">
+              <li>CTEs &amp; Window Functions</li>
+              <li>PostgreSQL / MySQL</li>
+              <li>Data Cleaning &amp; Joins</li>
+            </ul>
+            <div class="meter" aria-hidden="true"><span style="--fill: 92%"></span></div>
+          </article>
+
+          <!-- PYTHON -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-badge mono">PYTHON</span>
+              <span class="skill-level">Proficient</span>
+            </div>
+            <h3 class="skill-card__title">Data Wrangling &amp; Automation</h3>
+            <p class="skill-card__desc">Exploratory data analysis, automated reporting scripts, API/CSV ingestion, and statistical checks.</p>
+            <ul class="tag-list">
+              <li>Pandas &amp; NumPy</li>
+              <li>Matplotlib / Seaborn</li>
+              <li>Jupyter &amp; Scripting</li>
+            </ul>
+            <div class="meter" aria-hidden="true"><span style="--fill: 86%"></span></div>
+          </article>
+
+          <!-- EXCEL -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-badge mono">EXCEL</span>
+              <span class="skill-level">Advanced</span>
+            </div>
+            <h3 class="skill-card__title">Spreadsheets &amp; Financial Models</h3>
+            <p class="skill-card__desc">Dynamic formulas, Pivot Tables, Power Query pipelines, scenario modeling, and clean auditability.</p>
+            <ul class="tag-list">
+              <li>XLOOKUP &amp; INDEX/MATCH</li>
+              <li>Pivot Tables &amp; Power Query</li>
+              <li>Forecasting &amp; Modeling</li>
+            </ul>
+            <div class="meter" aria-hidden="true"><span style="--fill: 90%"></span></div>
+          </article>
+
+          <!-- POWER BI -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-badge mono">POWER BI</span>
+              <span class="skill-level">Advanced</span>
+            </div>
+            <h3 class="skill-card__title">BI Dashboards &amp; DAX</h3>
+            <p class="skill-card__desc">Star-schema data models, time-intelligence DAX measures, drill-through views, and executive KPIs.</p>
+            <ul class="tag-list">
+              <li>DAX Measures</li>
+              <li>Star Schema Modeling</li>
+              <li>Interactive Reports</li>
+            </ul>
+            <div class="meter" aria-hidden="true"><span style="--fill: 88%"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION (6 CARDS) ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <span class="section-tag">03 / SELECTED PROJECTS</span>
+            <h2 class="section-title">Real-world analytics case studies</h2>
+            <p class="section-desc">Click any project screenshot to inspect a larger view and full breakdown.</p>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="filter-bar" role="group" aria-label="Filter projects by tool">
+            <button class="filter-btn is-active" data-filter="all">All (6)</button>
+            <button class="filter-btn" data-filter="SQL">SQL</button>
+            <button class="filter-btn" data-filter="Python">Python</button>
+            <button class="filter-btn" data-filter="Excel">Excel</button>
+            <button class="filter-btn" data-filter="Power BI">Power BI</button>
+          </div>
+        </div>
+
+        <div class="projects__grid" id="projectsGrid">
+          <!-- PROJECT 1 -->
+          <article class="project-card glass-card reveal" data-tools="Power BI SQL">
+            <div class="project-card__media" data-modal-trigger>
+              <!-- EDIT: Replace src with your uploaded Project 1 screenshot -->
+              <img src="p dashboard.jpeg" alt="Sales & Revenue Executive Dashboard screenshot" loading="lazy" />
+              <span class="project-card__zoom">Inspect</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="chip">Power BI</span>
+                <span class="chip">SQL</span>
+              </div>
+              <!-- EDIT: Project 1 Title -->
+              <h3 class="project-card__title">Sales &amp; Revenue Performance Dashboard</h3>
+              <!-- EDIT: Project 1 Description -->
+              <p class="project-card__desc">
+                Built an interactive Power BI report backed by SQL views tracking regional revenue, margin variance, and quota attainment across product lines.
+              </p>
+              <div class="project-card__footer">
+                <!-- EDIT: Project 1 Links -->
+                <a href="https://github.com/yourusername/sales-revenue-dashboard" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Repo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project-card glass-card reveal" data-tools="SQL Python">
+            <div class="project-card__media" data-modal-trigger>
+              <!-- EDIT: Replace src with your uploaded Project 2 screenshot -->
+              <img src="dashboard1 (1).jpeg" alt="Customer Churn & Cohort Retention Analysis screenshot" loading="lazy" />
+              <span class="project-card__zoom">Inspect</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="chip">SQL</span>
+                <span class="chip">Python</span>
+              </div>
+              <!-- EDIT: Project 2 Title -->
+              <h3 class="project-card__title">Customer Churn &amp; Cohort Retention Analysis</h3>
+              <!-- EDIT: Project 2 Description -->
+              <p class="project-card__desc">
+                Segmented subscription cohorts using SQL window functions and Python to pinpoint early churn triggers and estimate high-risk recurring revenue.
+              </p>
+              <div class="project-card__footer">
+                <a href="https://github.com/yourusername/churn-cohort-analysis" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Repo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+          <article class="project-card glass-card reveal" data-tools="excel powerbi">
+            <div class="project-card__media" data-modal-trigger>
+              <!-- EDIT: Replace src with your uploaded Project 3 screenshot -->
+              <img src="dashboard1 (2).jpeg" alt="Financial Planning & Variance Tracker screenshot" loading="lazy" />
+              <span class="project-card__zoom">Inspect</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="chip">Excel</span>
+                <span class="chip">Power BI</span>
+              </div>
+              <!-- EDIT: Project 3 Title -->
+              <h3 class="project-card__title">Budget vs. Actuals &amp; Cash Flow Model</h3>
+              <!-- EDIT: Project 3 Description -->
+              <p class="project-card__desc">
+                Automated monthly actuals ingestion via Power Query and dynamic Excel/Power BI variance models highlighting department spend anomalies.
+              </p>
+              <div class="project-card__footer">
+                <a href="https://github.com/yourusername/budget-variance-model" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Repo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4 -->
+          <article class="project-card glass-card reveal" data-tools="Python SQL">
+            <div class="project-card__media" data-modal-trigger>
+              <!-- EDIT: Replace src with your uploaded Project 4 screenshot -->
+              <img src="assets/project-4.png" alt="Marketing Funnel & Attribution Pipeline screenshot" loading="lazy" />
+              <span class="project-card__zoom">Inspect</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="chip">Python</span>
+                <span class="chip">SQL</span>
+              </div>
+              <!-- EDIT: Project 4 Title -->
+              <h3 class="project-card__title">Marketing Funnel &amp; CAC Payback Study</h3>
+              <!-- EDIT: Project 4 Description -->
+              <p class="project-card__desc">
+                Analyzed multi-channel campaign conversion stages and customer acquisition cost payback periods to reallocate budget toward top-ROAS channels.
+              </p>
+              <div class="project-card__footer">
+                <a href="https://github.com/yourusername/marketing-funnel-study" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Repo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 5 -->
+          <article class="project-card glass-card reveal" data-tools="SQL Excel">
+            <div class="project-card__media" data-modal-trigger>
+              <!-- EDIT: Replace src with your uploaded Project 5 screenshot -->
+              <img src="assets/project-5.png" alt="Inventory & Supply Chain Optimization screenshot" loading="lazy" />
+              <span class="project-card__zoom">Inspect</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="chip">SQL</span>
+                <span class="chip">Excel</span>
+              </div>
+              <!-- EDIT: Project 5 Title -->
+              <h3 class="project-card__title">Inventory Turnover &amp; Stockout Analyzer</h3>
+              <!-- EDIT: Project 5 Description -->
+              <p class="project-card__desc">
+                Identified slow-moving SKUs, reorder thresholds, and supplier lead-time delays to cut stockouts while reducing excess holding inventory.
+              </p>
+              <div class="project-card__footer">
+                <a href="https://github.com/yourusername/inventory-optimization" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Repo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 6 -->
+          <article class="project-card glass-card reveal" data-tools="Power BI Python">
+            <div class="project-card__media" data-modal-trigger>
+              <!-- EDIT: Replace src with your uploaded Project 6 screenshot -->
+              <img src="assets/project-6.png" alt="Product Usage & Engagement Analytics screenshot" loading="lazy" />
+              <span class="project-card__zoom">Inspect</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="chip">Power BI</span>
+                <span class="chip">Python</span>
+              </div>
+              <!-- EDIT: Project 6 Title -->
+              <h3 class="project-card__title">Product Feature Adoption &amp; Funnel Monitor</h3>
+              <!-- EDIT: Project 6 Description -->
+              <p class="project-card__desc">
+                Tracked onboarding completion, weekly active usage, and feature stickiness to surface friction points across user segments.
+              </p>
+              <div class="project-card__footer">
+                <a href="https://github.com/yourusername/product-usage-analytics" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Repo &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION & CERTIFICATIONS SECTION ================= -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / EDUCATION &amp; CERTIFICATIONS</span>
+          <h2 class="section-title">Academic background &amp; credentials</h2>
+        </div>
+
+        <div class="credentials__grid">
+          <!-- EDUCATION -->
+          <div class="glass-card reveal">
+            <h3 class="card-heading">Education</h3>
+            <div class="timeline-list">
+              <!-- EDIT: Your Degree / University -->
+              <div class="timeline-item">
+                <span class="timeline-date mono">2024 – 2027</span>
+                <h4>Bachelor of Business Administration</h4>
+                <p class="muted">Maharishi dhyanchandra university • GPA: 6.9 / 10.0</p>
+                <p class="timeline-note">marketing,business stretagy.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CERTIFICATIONS -->
+          <div class="glass-card reveal">
+            <h3 class="card-heading">Certifications</h3>
+            <ul class="cert-list">
+              <!-- EDIT: Your Certifications -->
+              <li class="cert-item">
+                <div>
+                  <h4>Certified: Data Analyist</h4>
+                  <span class="muted">  Data Modeling</span>
+                </div>
+                <span class="cert-year mono">2026</span>
+              
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / CONTACT</span>
+          <h2 class="section-title">Let&apos;s work together</h2>
+          <p class="section-desc">Have a Data Analyst role, case study, or analytics opportunity? Send a note below.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info glass-card reveal">
+            <h3>Direct Channels</h3>
+            <p class="muted">Prefer email or social links? Reach out directly anytime.</p>
+
+            <div class="contact-links">
+              <!-- EDIT: Your Email -->
+              <a href="mailto:alex.rivera.analytics@example.com" class="contact-link-row">
+                <span class="mono">Email</span>
+                <span>adityajoshi2210@gmail.com</span>
+              </a>
+              <!-- EDIT: Your Location -->
+              <div class="contact-link-row contact-link-row--static">
+                <span class="mono">Location</span>
+                <span>Remote / Hybrid / Relocation Ready</span>
+              </div>
+            </div>
+
+            <div class="hero__cta-group" style="margin-top: 1.5rem;">
+              <a href="https://github.com/adityajoshi2210-alt!" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">GitHub</a>
+              <a href="https://linkedin.com/in/aditya-joshi-a58b26450" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">LinkedIn</a>
+              <a href="index1 (1).pdf" download class="btn btn--primary btn--sm">Resume PDF</a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Jordan Taylor" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="jordan@company.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Data Analyst Opportunity" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Share role details, timeline, or how I can help..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <!-- EDIT: Footer Copyright -->
+      <p class="muted">&copy; <span id="year"></span> Alex Rivera. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#hero">Top</a>
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= PROJECT SCREENSHOT LIGHTBOX MODAL ================= -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog glass-card">
+      <button class="modal__close" id="modalClose" aria-label="Close preview">&times;</button>
+      <img src="" alt="" id="modalImg" class="modal__img" />
+      <div class="modal__body">
+        <div id="modalTags" class="project-card__tags"></div>
+        <h3 id="modalTitle" class="project-card__title"></h3>
+        <p id="modalDesc" class="project-card__desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
